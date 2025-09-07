@@ -1,0 +1,34 @@
+.Dieting {
+    border-radius: 10px 150px 10px 10px;
+    width: 100vh;
+    height: 54vh !important;
+}
+.btn-gender{
+    border: 1px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px grey;
+    margin-top: 32px;
+}
+.diet-title{
+    padding-bottom: 12px;
+    border-bottom: 1px solid gray;
+}
+.img-gender{
+    height: auto !important;
+}
+.sec-gender{
+    margin-left: -25px;
+}
+.form-submit-data{
+    padding-top: 20px;
+}
+.style-table{
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+.p-data{
+    overflow-wrap: break-word;
+    padding-top: 10px;
+    font-size: 16px;
+    color: #000;
+}
